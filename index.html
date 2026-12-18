@@ -1,0 +1,200 @@
+<title>Kevin Yadiel Serrano López</title>
+<meta name="claude:search" content="Página personal de Kevin Yadiel Serrano López, emprendedor digital de Varadero, Cuba. Tiene una biografía en tercera persona, su visión, sus valores y un correo de contacto. Es un sitio de una sola página, tipo ficha personal o portafolio. También se conoce como el sitio de VoluntadBiz.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kevin Yadiel Serrano López es un emprendedor digital de Varadero, Cuba, creador de VoluntadBiz. Conoce su historia, su visión y sus valores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: una sola columna con una línea de horizonte (mar y cielo) que cruza la cabecera; el nombre grande arriba y secciones sobrias debajo. */
+  :root {
+    --bg: #F2F7F7;
+    --surface: #E4EEEF;
+    --fg: #0C2B33;
+    --muted: #4A6870;
+    --line: #BFD3D6;
+    --accent: #0B7480;
+    --sun: #D98E04;
+    --on-accent: #FFFFFF;
+    --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #08181D; --surface: #0F2830; --fg: #E6F1F2; --muted: #93B0B6;
+      --line: #1F4048; --accent: #4FC3CF; --sun: #F2B33D; --on-accent: #06181C;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #08181D; --surface: #0F2830; --fg: #E6F1F2; --muted: #93B0B6;
+    --line: #1F4048; --accent: #4FC3CF; --sun: #F2B33D; --on-accent: #06181C;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: var(--font-body); font-size: 17px; line-height: 1.65;
+    padding-block: 0;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .wrap { max-width: 760px; margin-inline: auto; }
+  header.top { padding-block: 56px 40px; position: relative; }
+  .eyebrow {
+    font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 600; margin: 0 0 16px;
+  }
+  h1 {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: clamp(2.5rem, 9vw, 4.6rem); line-height: 1.02; letter-spacing: -.02em;
+    margin: 0 0 24px; text-wrap: balance;
+  }
+  .horizon { position: relative; height: 18px; margin-block: 8px 28px; }
+  .horizon::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: var(--line); }
+  .horizon::after {
+    content: ""; position: absolute; left: 0; top: 0; width: 18px; height: 18px;
+    border-radius: 50%; background: var(--sun);
+  }
+  .quote {
+    font-family: var(--font-display); font-weight: 500;
+    font-size: clamp(1.25rem, 4vw, 1.65rem); line-height: 1.3; margin: 0; color: var(--fg);
+    text-wrap: balance;
+  }
+  section { padding-block: 40px; border-top: 1px solid var(--line); }
+  h2 {
+    font-family: var(--font-display); font-weight: 700; font-size: 1.6rem;
+    letter-spacing: -.01em; margin: 0 0 16px; text-wrap: balance;
+  }
+  p { margin: 0 0 16px; max-width: 65ch; }
+  .lead { font-size: 1.12rem; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0 0; padding: 0; list-style: none; }
+  .facts li { background: var(--surface); padding: 14px 16px; border-radius: 8px; min-width: 0; }
+  .facts b { display: block; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .facts span { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; }
+  dl.values { margin: 0; display: grid; gap: 0; }
+  dl.values > div { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+  dl.values > div:last-child { border-bottom: 0; }
+  dt { font-family: var(--font-display); font-weight: 700; color: var(--accent); }
+  dd { margin: 0; min-width: 0; }
+  .moves { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+  .moves li { padding-left: 20px; position: relative; max-width: 65ch; }
+  .moves li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--sun); }
+  .moves strong { font-weight: 600; }
+  .contact-box { background: var(--surface); border-radius: 10px; padding: 24px; }
+  .email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+  .email { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; overflow-wrap: anywhere; min-width: 0; user-select: all; }
+  button {
+    font: inherit; font-weight: 600; font-size: 15px; cursor: pointer;
+    background: var(--accent); color: var(--on-accent); border: 0; border-radius: 8px; padding: 10px 18px;
+  }
+  button:hover { filter: brightness(1.08); }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
+  footer { padding-block: 32px 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0; }
+  @media (max-width: 560px) {
+    dl.values > div { grid-template-columns: 1fr; gap: 2px; }
+    header.top { padding-block: 40px 28px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    button { transition: filter .15s ease; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kevin Yadiel Serrano López",
+  "jobTitle": "Emprendedor digital",
+  "email": "contacto.voluntadbiz@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Varadero", "addressCountry": "CU" },
+  "description": "Emprendedor digital de Varadero, Cuba, creador de VoluntadBiz."
+}
+</script>
+
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">Emprendedor digital · Varadero, Cuba</p>
+    <h1>Kevin Yadiel Serrano López</h1>
+    <div class="horizon" aria-hidden="true"></div>
+    <p class="quote">“La libertad no se espera, se construye.”</p>
+  </header>
+
+  <section id="perfil">
+    <h2>Perfil</h2>
+    <p class="lead"><b>Kevin Yadiel Serrano López</b> es un emprendedor digital cubano de Varadero, en Matanzas. Es el creador de <b>VoluntadBiz</b>, el proyecto desde el que comparte su camino y lo que va aprendiendo mientras construye algo propio.</p>
+    <p>Desde muy temprano entendió que no quería una vida marcada por la rutina y los límites de otros. Buscó un camino con sus propias ideas, su tiempo y sus decisiones. Lo mueven la curiosidad, la disciplina y las ganas de crecer. Donde otros ven obstáculos, él ve oportunidades.</p>
+    <ul class="facts">
+      <li><b>Nombre</b><span>Kevin Yadiel Serrano López</span></li>
+      <li><b>Ocupación</b><span>Emprendedor digital</span></li>
+      <li><b>Lugar</b><span>Varadero, Cuba</span></li>
+      <li><b>Proyecto</b><span>VoluntadBiz</span></li>
+    </ul>
+  </section>
+
+  <section id="vision">
+    <h2>Su visión</h2>
+    <p>Kevin cree en un futuro donde cada persona pueda vivir con más libertad, más tranquilidad y más posibilidades. Quiere construir una vida y un proyecto sólidos, basados en el esfuerzo, la honestidad y la constancia, y demostrar que desde cualquier lugar se puede soñar en grande.</p>
+    <p>No cree en los atajos ni en las promesas vacías. Cree en el trabajo diario, en las decisiones inteligentes y en la paciencia de quien sabe adónde va.</p>
+  </section>
+
+  <section id="mueve">
+    <h2>Lo que lo mueve</h2>
+    <ul class="moves">
+      <li><strong>Aprender sin parar.</strong> Para él, el conocimiento es la herramienta más poderosa que existe.</li>
+      <li><strong>Actuar con honestidad.</strong> La confianza se construye con hechos, con palabra cumplida y con trato justo.</li>
+      <li><strong>Pensar en grande y empezar hoy.</strong> No hace falta tenerlo todo resuelto, solo decidirse y dar el primer paso.</li>
+      <li><strong>Ser constante.</strong> Los grandes resultados llegan de repetir lo correcto muchos días seguidos.</li>
+      <li><strong>Ayudar a otros a crecer.</strong> Cuando lo que aprende inspira a alguien más, el esfuerzo vale doble.</li>
+    </ul>
+  </section>
+
+  <section id="valores">
+    <h2>Sus valores</h2>
+    <dl class="values">
+      <div><dt>Disciplina</dt><dd>Hacer lo que hay que hacer, tenga ganas o no.</dd></div>
+      <div><dt>Perseverancia</dt><dd>Caerse, levantarse y seguir, las veces que haga falta.</dd></div>
+      <div><dt>Visión</dt><dd>Mirar más allá del presente y trabajar por lo que quiere lograr.</dd></div>
+      <div><dt>Humildad</dt><dd>Reconocer que siempre hay algo nuevo que aprender y alguien de quien aprenderlo.</dd></div>
+      <div><dt>Compromiso</dt><dd>Cumplir lo que dice y respetar a quienes confían en él.</dd></div>
+    </dl>
+  </section>
+
+  <section id="proposito">
+    <h2>Su propósito</h2>
+    <p>Kevin quiere demostrar que con voluntad, visión y constancia se puede avanzar hacia una vida con más libertad. Comparte ese camino con sinceridad, sin adornos y con la mentalidad de quien está construyendo algo propio y quiere que otros también lo logren.</p>
+    <p><i>Nadie empieza sabiéndolo todo. Lo importante no es dónde comienzas, sino que te atrevas a comenzar.</i></p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contact-box">
+      <p>¿Quieres conectar, compartir ideas o hablar de proyectos? Escríbele a Kevin.</p>
+      <div class="email-row">
+        <span class="email" id="email">contacto.voluntadbiz@gmail.com</span>
+        <button type="button" id="copy">Copiar correo</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Sitio personal de Kevin Yadiel Serrano López · Varadero, Cuba · VoluntadBiz</p>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy');
+    var mail = document.getElementById('email');
+    function selectText() {
+      var r = document.createRange(); r.selectNodeContents(mail);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    }
+    btn.addEventListener('click', function () {
+      var text = mail.textContent.trim();
+      var done = function () { btn.textContent = 'Correo copiado'; setTimeout(function () { btn.textContent = 'Copiar correo'; }, 2000); };
+      try {
+        navigator.clipboard.writeText(text).then(done, function () { selectText(); btn.textContent = 'Selecciónalo y cópialo'; });
+      } catch (e) { selectText(); btn.textContent = 'Selecciónalo y cópialo'; }
+    });
+  })();
+</script>
